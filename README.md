@@ -1,4 +1,4 @@
-# repo-portfolio-page
+# reposhelf-portfolio
 
 Turn a list of your projects into a clean one-page portfolio site. Publish it free on GitHub Pages.
 
