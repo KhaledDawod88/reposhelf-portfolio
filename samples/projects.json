@@ -1,0 +1,15 @@
+{
+  "profile": {
+    "name": "Khaled Dawod",
+    "role": "Data, QA and telecom professional",
+    "bio": "Small tools that turn data and test work into clear reports. Every project below is open source and uses synthetic or public data only."
+  },
+  "projects": [
+    {"name": "sheet-to-dashboard", "url": "https://github.com/KhaledDawod88/sheet-to-dashboard", "description": "CSV or Excel file in, one HTML dashboard out.", "group": "Data and reporting", "tags": ["python", "dashboard"]},
+    {"name": "tidy-table", "url": "https://github.com/KhaledDawod88/tidy-table", "description": "Clean a messy CSV and get a before/after report.", "group": "Data and reporting", "tags": ["python", "data-cleaning"]},
+    {"name": "kpi-brief-writer", "url": "https://github.com/KhaledDawod88/kpi-brief-writer", "description": "KPI table to a short English and Arabic brief.", "group": "Data and reporting", "tags": ["python", "reporting"]},
+    {"name": "kpi-explainer-lab", "url": "https://github.com/KhaledDawod88/kpi-explainer-lab", "description": "Synthetic KPI data turned into a plain-language report and share card.", "group": "Data and reporting", "tags": ["python", "kpi"]},
+    {"name": "arabic-sparks", "url": "https://github.com/KhaledDawod88/arabic-sparks", "description": "Arabic fun facts and words that entered English, as share cards.", "group": "Content", "tags": ["arabic", "cards"]},
+    {"name": "kidlesson-2d", "url": "https://github.com/KhaledDawod88/kidlesson-2d", "description": "Short animated English lessons for kids, built from JSON lesson files.", "group": "Kids and education", "tags": ["education", "video"]}
+  ]
+}
